@@ -6,6 +6,8 @@ A robot arm controlled by an AI agent. You write a command in plain language (Uk
 
 Inspired by Google DeepMind, the project was built for about £140.
 
+[![Watch the demo on YouTube](https://img.youtube.com/vi/Tfkw0eGHkdg/hqdefault.jpg)](https://youtu.be/Tfkw0eGHkdg)
+
 ## What it can do
 
 - Wave hello on request: "Помахай мені рукою в якості привітання"
@@ -33,7 +35,7 @@ Core principle: the model proposes, the code decides. Potentially unsafe or inco
 - Freenove robot arm (open-source) with Raspberry Pi connected to the motor driver board
 - Any smartphone as a camera
 - A laptop running the agent
-- An A4 sheet with ArUco markers in the corners
+- An A4 sheet with ArUco markers in the corners ([marker generator](https://chev.me/arucogen/))
 
 ## Quick start
 
@@ -87,6 +89,8 @@ MIT, see [LICENSE](LICENSE).
 
 Натхненний розробками Google DeepMind, проєкт зібрано з бюджетом приблизно £140.
 
+[![Дивитися демо на YouTube](https://img.youtube.com/vi/lzi9siXJIns/hqdefault.jpg)](https://youtu.be/lzi9siXJIns)
+
 ## Що вміє
 
 - Помахати рукою на прохання: «Помахай мені рукою в якості привітання»
@@ -114,7 +118,7 @@ MIT, see [LICENSE](LICENSE).
 - Open-source роборука Freenove з Raspberry Pi, підключеним до плати керування моторами
 - Будь-який смартфон у ролі камери
 - Ноутбук, на якому працює агент
-- Аркуш А4 з ArUco-маркерами по кутах
+- Аркуш А4 з ArUco-маркерами по кутах ([генератор маркерів](https://chev.me/arucogen/))
 
 ## Швидкий старт
 
