@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Agentic Robot Arm"
+abstract: "An autonomous robot arm controlled by an AI agent. A multimodal LLM with computer vision turns natural-language commands in any language into actions, while local code validates every move before execution."
+type: software
+authors:
+  - alias: "oleksandr-g-rock"
+repository-code: "https://github.com/oleksandr-g-rock/roboarm"
+license: MIT
+version: "0.1.0"
+date-released: "2026-11-26"
+keywords:
+  - robotics
+  - robot arm
+  - agentic AI
+  - large language models
+  - computer vision
+  - Raspberry Pi
